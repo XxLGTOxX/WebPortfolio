@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Portfolio & UX Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-indigo-600 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold">Web Portfolio & UX Analysis</h1>
+                <p class="text-sm text-indigo-100">Unit 1 Evidence | Luis Gerardo Terrazas Obregon</p>
+            </div>
+
+            <!-- Tab Navigation -->
+            <nav class="mt-4 md:mt-0 flex space-x-2 bg-indigo-700/50 p-1 rounded-lg">
+                <button onclick="switchTab('essay1')" id="btn-essay1"
+                    class="px-4 py-2 rounded-md text-sm font-semibold transition-all duration-300 bg-white text-indigo-700 shadow-sm">
+                    Essay 1: Usability
+                </button>
+                <button onclick="switchTab('essay2')" id="btn-essay2"
+                    class="px-4 py-2 rounded-md text-sm font-semibold text-indigo-100 hover:bg-indigo-600 transition-all duration-300">
+                    Essay 2: UX Reflection
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-10 flex-grow">
+
+        <!-- Tab 1: Essay 1 (Usability & Accessibility) -->
+        <div id="tab-essay1" class="tab-content transition-opacity duration-500">
+            <section class="bg-white rounded-xl shadow-md overflow-hidden border-l-8 border-blue-500 max-w-4xl mx-auto">
+                <div class="p-8 md:p-12">
+                    <div class="uppercase tracking-wide text-sm text-blue-500 font-semibold mb-2">Evidence 1</div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Usability and Accessibility: Concepts and Analysis
+                    </h2>
+
+                    <article class="prose prose-blue max-w-none text-gray-600 leading-relaxed">
+                        <h3 class="text-xl font-semibold text-gray-800 mt-4 mb-2">Introduction</h3>
+                        <p class="mb-4">
+                            In the realm of digital product design, <strong>Usability</strong> and
+                            <strong>Accessibility</strong> are two foundational pillars that, while distinct, often
+                            overlap to create superior user experiences. Usability refers to the ease with which a user
+                            can interact with a product to achieve a specific goal with effectiveness, efficiency, and
+                            satisfaction. Accessibility, on the other hand, focuses on inclusivity, ensuring that
+                            products are usable by people with the widest possible range of abilities, including those
+                            with disabilities.
+                        </p>
+
+                        <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-2">Analysis of Software Examples</h3>
+                        <p class="mb-4 text-sm italic bg-blue-50 p-3 rounded-lg border-l-4 border-blue-400">
+                            <strong>Context:</strong> Analyzing industry-standard examples to illustrate key concepts.
+                        </p>
+
+                        <div class="grid md:grid-cols-2 gap-6 mt-6">
+                            <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                                <h4 class="font-bold text-gray-800 mb-2 flex items-center">
+                                    <span
+                                        class="w-8 h-8 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mr-2">1</span>
+                                    Screen Reader Compatibility
+                                </h4>
+                                <p class="text-sm text-gray-600">
+                                    <strong>Concept: Accessibility.</strong> Implementing semantic HTML and ARIA labels
+                                    allows screen readers (NVDA, VoiceOver) to navigate complex interfaces. This
+                                    compliance removes "sight" as a requirement, embodying the core principle of equal
+                                    access.
+                                </p>
+                            </div>
+
+                            <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                                <h4 class="font-bold text-gray-800 mb-2 flex items-center">
+                                    <span
+                                        class="w-8 h-8 bg-green-100 text-green-600 rounded-full flex items-center justify-center mr-2">2</span>
+                                    Undo Functionality
+                                </h4>
+                                <p class="text-sm text-gray-600">
+                                    <strong>Concept: Usability.</strong> The "Undo" feature in editors like Word
+                                    supports the heuristic of "User Control and Freedom." It allows experimentation
+                                    without fear of error, significantly enhancing efficiency and user confidence.
+                                </p>
+                            </div>
+                        </div>
+
+                        <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-2">Conclusion</h3>
+                        <p>
+                            In conclusion, while usability optimizes the experience for the "average" user,
+                            accessibility ensures that the "average" includes everyone. Analyzing software through these
+                            lenses reveals that the best digital products are those that treat human diversity not as an
+                            edge case, but as a core design constraint.
+                        </p>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tab 2: Essay 2 (UX Reflection) -->
+        <div id="tab-essay2" class="tab-content hidden">
+            <!-- Hero Section -->
+            <div
+                class="bg-slate-900 rounded-2xl p-8 md:p-12 text-center text-white shadow-2xl mb-10 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-emerald-900/50 to-slate-900/50">
+                </div>
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">The Essence of UX</h2>
+                    <p class="text-xl text-emerald-400 font-light italic">"UX is not just what it looks like and feels
+                        like. UX is how it works."</p>
+                    <p class="text-sm text-slate-400 mt-2">— Steve Jobs</p>
+                </div>
+            </div>
+
+            <!-- Definition Card -->
+            <div class="max-w-4xl mx-auto mb-12 transform hover:scale-[1.01] transition-transform duration-300">
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-emerald-500">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">What is User Experience?</h3>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        <strong>User Experience (UX)</strong> is the holistic journey a person experiences when
+                        interacting with a product. It's not a single step but a continuous cycle of understanding user
+                        needs, solving their problems, and evoking positive emotions. It is deeply rooted in
+                        <strong>empathy</strong>—understanding the "why" before solving the "how."
+                    </p>
+                </div>
+            </div>
+
+            <!-- UX vs UI Comparison -->
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 mb-12">
+                <!-- UI Card -->
+                <div
+                    class="group bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 border border-slate-100 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-9xl font-bold text-blue-500">UI</span>
+                    </div>
+                    <div class="relative z-10">
+                        <h3
+                            class="text-2xl font-bold text-blue-600 mb-4 group-hover:translate-x-2 transition-transform">
+                            The User Interface</h3>
+                        <p class="text-gray-600 mb-4">The visual surface. The look and feel.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-gray-700">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                Visual Elements (Buttons, Colors)
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                Typography & Layouts
+                            </li>
+                            <li class="flex items-center text-gray-700">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <em>"The Saddle, Stirrups, and Reins"</em>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- UX Card -->
+                <div
+                    class="group bg-slate-800 p-8 rounded-xl shadow-lg hover:shadow-2xl hover:bg-slate-750 transition-all duration-300 border border-slate-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-9xl font-bold text-emerald-500">UX</span>
+                    </div>
+                    <div class="relative z-10">
+                        <h3
+                            class="text-2xl font-bold text-emerald-400 mb-4 group-hover:translate-x-2 transition-transform">
+                            The User Experience</h3>
+                        <p class="text-slate-300 mb-4">The structural concern. The logic and flow.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-center text-slate-200">
+                                <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+                                Research & Empathy
+                            </li>
+                            <li class="flex items-center text-slate-200">
+                                <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+                                Flow & Usability
+                            </li>
+                            <li class="flex items-center text-slate-200">
+                                <span class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+                                <em>"The Feeling of Riding the Horse"</em>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conclusion -->
+            <div class="max-w-3xl mx-auto text-center bg-emerald-50 p-8 rounded-full">
+                <p class="text-emerald-900 font-medium italic">
+                    "To build truly impactful software, one must first be a UX designer—an architect of
+                    experiences—before becoming a UI designer who paints the walls."
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-6 mt-auto">
+        <div class="container mx-auto px-6 text-center text-sm">
+            <p>&copy; 2026 Web Portfolio Evidence. Created for UTCH BIS - UX Unit 1.</p>
+        </div>
+    </footer>
+
+    <!-- Tab Logic Script -->
+    <script>
+        function switchTab(tabName) {
+            // Content
+            document.getElementById('tab-essay1').classList.add('hidden');
+            document.getElementById('tab-essay2').classList.add('hidden');
+            document.getElementById('tab-' + tabName).classList.remove('hidden');
+
+            // Buttons
+            const btn1 = document.getElementById('btn-essay1');
+            const btn2 = document.getElementById('btn-essay2');
+
+            const activeClasses = ['bg-white', 'text-indigo-700', 'shadow-sm'];
+            const inactiveClasses = ['text-indigo-100', 'hover:bg-indigo-600'];
+
+            if (tabName === 'essay1') {
+                btn1.classList.add(...activeClasses);
+                btn1.classList.remove(...inactiveClasses);
+                btn2.classList.remove(...activeClasses);
+                btn2.classList.add(...inactiveClasses);
+            } else {
+                btn2.classList.add(...activeClasses);
+                btn2.classList.remove(...inactiveClasses);
+                btn1.classList.remove(...activeClasses);
+                btn1.classList.add(...inactiveClasses);
+            }
+        }
+    </script>
+
+</body>
+
+</html>
